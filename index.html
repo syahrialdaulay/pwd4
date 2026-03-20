@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SyahrialDev — Portofolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="#beranda" class="nav-logo">SyahrialDev</a>
+
+    <ul class="nav-tautan">
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#keahlian">Keahlian</a></li>
+      <li><a href="#portofolio">Portofolio</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+
+    <a href="#kontak" class="tombol-sewa">Hire Me</a>
+
+    <button id="toggleDark" style="margin-left:10px;">🌙</button>
+
+    <button class="hamburger" id="hamburger" aria-label="Buka menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Menu Navigasi Mobile -->
+  <div class="nav-overlay" id="navOverlay">
+    <a href="#beranda"    onclick="tutupNav()">Beranda</a>
+    <a href="#tentang"    onclick="tutupNav()">Tentang</a>
+    <a href="#keahlian"   onclick="tutupNav()">Keahlian</a>
+    <a href="#portofolio" onclick="tutupNav()">Portofolio</a>
+    <a href="#kontak"     onclick="tutupNav()">Kontak</a>
+    <a href="#kontak" class="tombol-sewa" onclick="tutupNav()">Hire Me</a>
+  </div>
+
+  <section id="beranda">
+    <div class="hero-grid container">
+      <div class="hero-kiri">
+        <div class="hero-sambutan">Selamat datang di portofolio saya</div>
+
+        <h1 class="hero-nama">
+          Syahrial<br>
+          <span>Husna Daulay</span>
+        </h1>
+
+        <p class="hero-jabatan">Mahasiswa Sistem Informasi &amp; IoT Developer</p>
+
+        <p class="hero-bio">
+          Saya membangun solusi teknologi yang menghubungkan dunia fisik dan digital
+          dari sistem embedded hingga aplikasi web modern. Bersemangat dalam mengeksplorasi
+          IoT, kecerdasan buatan, dan desain produk inovatif.
+        </p>
+
+        <div class="hero-tombol">
+          <a href="#portofolio" class="tombol-utama"><span>🚀</span> Lihat Portofolio</a>
+          <a href="#kontak" class="tombol-garis"><span>💬</span> Hubungi Saya</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tentang">
+    <div class="container tentang-grid">
+
+      <div class="tentang-foto-bungkus tampil">
+        <div class="tentang-foto">
+          <img src="fhoto.jpg.jpeg" alt="Syahrial Husna Daulay" style="width:100%;height:100%;object-fit:cover;object-position:top;border-radius:20px;position:relative;z-index:1;">
+        </div>
+        <div class="tentang-label-foto">📍 Sumatera Utara</div>
+      </div>
+
+      <div class="tentang-teks tampil">
+        <div class="label-seksi">✦ Tentang Saya</div>
+        <h2 class="judul-seksi">Inovator Muda,<br>Pemecah Masalah Nyata</h2>
+
+        <p>
+          Saya adalah mahasiswa Sistem Informasi yang aktif mengembangkan diri di bidang
+          Internet of Things (IoT), pengembangan web, dan desain sistem cerdas. Saya percaya
+          bahwa teknologi bukan hanya tentang kode melainkan tentang dampak nyata bagi masyarakat.
+        </p>
+        <p>
+          Sebagai mahasiswa Sistem Informasi, saya berkomitmen mengeksplorasi potensi IoT dan sistem cerdas untuk menghasilkan 
+          keputusan berbasis data. Dari perancangan sensor pintar untuk monitoring kesehatan hingga implementasi robotika berbasis AI, fokus saya adalah membangun 
+          ekosistem digital yang tidak hanya canggih secara teknis, namun juga relevan secara fungsional, sosial, dan berkelanjutan.
+        </p>
+
+        <div class="kutipan-highlight">
+          "Teknologi terbaik adalah teknologi yang bisa dirasakan manfaatnya oleh semua orang,
+          bukan hanya oleh mereka yang membuatnya."
+        </div>
+
+        <div class="tentang-statistik">
+          <div class="kartu-statistik">
+            <div class="angka-statistik">6+</div>
+            <div class="label-statistik">Proyek Selesai</div>
+          </div>
+          <div class="kartu-statistik">
+            <div class="angka-statistik">2thn</div>
+            <div class="label-statistik">Pengalaman</div>
+          </div>
+          <div class="kartu-statistik">
+            <div class="angka-statistik">3+</div>
+            <div class="label-statistik">Kompetisi</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       SEKSI KEAHLIAN
+       ============================================ -->
+  <section id="keahlian">
+    <div class="container">
+
+      <div class="keahlian-header tampil">
+        <div class="label-seksi">✦ Teknologi</div>
+        <h2 class="judul-seksi">Keahlian &amp; Bahasa Pemrograman</h2>
+        <p class="subjudul-seksi">
+          Bahasa dan teknologi yang saya kuasai untuk membangun solusi dari perangkat keras hingga aplikasi.
+        </p>
+      </div>
+
+      <div class="grid-keahlian">
+        <div class="kartu-keahlian tampil">
+          <span class="ikon-keahlian">🐍</span>
+          <div class="nama-keahlian">Python</div>
+          <div class="deskripsi-keahlian">Andalan untuk AI/ML, analisis data, otomasi, dan pengembangan backend sistem IoT.</div>
+        </div>
+        <div class="kartu-keahlian tampil">
+          <span class="ikon-keahlian">⚙️</span>
+          <div class="nama-keahlian">C / C++</div>
+          <div class="deskripsi-keahlian">Bahasa utama pemrograman mikrokontroler, embedded system, dan kendali robot.</div>
+        </div>
+        <div class="kartu-keahlian tampil">
+          <span class="ikon-keahlian">🌐</span>
+          <div class="nama-keahlian">HTML &amp; CSS</div>
+          <div class="deskripsi-keahlian">Fondasi tampilan web — markup semantik dan desain antarmuka yang responsif.</div>
+        </div>
+        <div class="kartu-keahlian tampil">
+          <span class="ikon-keahlian">⚡</span>
+          <div class="nama-keahlian">JavaScript</div>
+          <div class="deskripsi-keahlian">Untuk membangun antarmuka web interaktif dan aplikasi berbasis data real-time.</div>
+        </div>
+        <div class="kartu-keahlian tampil">
+          <span class="ikon-keahlian">🐘</span>
+          <div class="nama-keahlian">PHP</div>
+          <div class="deskripsi-keahlian">Pengembangan aplikasi web dinamis dan sistem informasi berbasis server.</div>
+        </div>
+        <div class="kartu-keahlian tampil">
+          <span class="ikon-keahlian">🗄️</span>
+          <div class="nama-keahlian">SQL</div>
+          <div class="deskripsi-keahlian">Pengelolaan dan kueri basis data relasional untuk sistem informasi yang efisien.</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       SEKSI PORTOFOLIO
+       ============================================ -->
+  <section id="portofolio">
+    <div class="container">
+
+      <div class="portofolio-header tampil">
+        <div class="label-seksi">✦ Karya Saya</div>
+        <h2 class="judul-seksi">Proyek Unggulan</h2>
+        <p class="subjudul-seksi">
+          Kumpulan proyek nyata yang mencerminkan passion saya di bidang IoT, AI, dan pengembangan teknologi.
+        </p>
+      </div>
+
+      <div class="grid-portofolio">
+
+        <!-- Proyek 1 -->
+        <div class="kartu-proyek tampil">
+          <div class="gambar-proyek">
+            🌡️
+            <div class="kategori-proyek">IoT · Kesehatan</div>
+          </div>
+          <div class="isi-proyek">
+            <div class="judul-proyek">VitaTrack — Wearable Kesehatan Pintar</div>
+            <div class="deskripsi-proyek">Gelang pintar berbasis ESP32 yang memantau detak jantung, suhu tubuh, dan saturasi oksigen (SpO2) secara real-time dengan notifikasi darurat otomatis ke keluarga via Telegram.</div>
+            <div class="tumpukan-teknologi">
+              <span class="lencana-teknologi">ESP32</span>
+              <span class="lencana-teknologi hijau">C++</span>
+              <span class="lencana-teknologi ungu">Firebase</span>
+              <span class="lencana-teknologi">MAX30102</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 2 -->
+        <div class="kartu-proyek tampil">
+          <div class="gambar-proyek">
+            🔥
+            <div class="kategori-proyek">AI · Keselamatan</div>
+          </div>
+          <div class="isi-proyek">
+            <div class="judul-proyek">FireGuard — Deteksi Kebakaran Cerdas</div>
+            <div class="deskripsi-proyek">Sistem deteksi kebakaran berbasis computer vision menggunakan kamera CCTV. Model AI mendeteksi asap dan api lebih cepat dari sensor konvensional dan mengirim alarm darurat otomatis.</div>
+            <div class="tumpukan-teknologi">
+              <span class="lencana-teknologi">Python</span>
+              <span class="lencana-teknologi hijau">YOLOv8</span>
+              <span class="lencana-teknologi ungu">OpenCV</span>
+              <span class="lencana-teknologi">Telegram Bot</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 3 -->
+        <div class="kartu-proyek tampil">
+          <div class="gambar-proyek">
+            📦
+            <div class="kategori-proyek">Web · UMKM</div>
+          </div>
+          <div class="isi-proyek">
+            <div class="judul-proyek">StockIn — Manajemen Inventaris UMKM</div>
+            <div class="deskripsi-proyek">Aplikasi web manajemen stok barang untuk usaha kecil dengan fitur scan barcode, laporan penjualan otomatis, peringatan stok menipis, dan ekspor data ke Excel.</div>
+            <div class="tumpukan-teknologi">
+              <span class="lencana-teknologi">PHP</span>
+              <span class="lencana-teknologi hijau">MySQL</span>
+              <span class="lencana-teknologi ungu">JavaScript</span>
+              <span class="lencana-teknologi">Bootstrap</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 4 -->
+        <div class="kartu-proyek tampil">
+          <div class="gambar-proyek">
+            🌊
+            <div class="kategori-proyek">IoT · Lingkungan</div>
+          </div>
+          <div class="isi-proyek">
+            <div class="judul-proyek">FloodAlert — Sistem Peringatan Banjir</div>
+            <div class="deskripsi-proyek">Sistem peringatan dini banjir menggunakan sensor ultrasonik yang dipasang di sungai. Data ketinggian air dikirim real-time dan warga mendapat SMS peringatan otomatis sebelum banjir tiba.</div>
+            <div class="tumpukan-teknologi">
+              <span class="lencana-teknologi">Arduino</span>
+              <span class="lencana-teknologi hijau">C++</span>
+              <span class="lencana-teknologi ungu">GSM SIM800</span>
+              <span class="lencana-teknologi">ThingSpeak</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 5 -->
+        <div class="kartu-proyek tampil">
+          <div class="gambar-proyek">
+            🎓
+            <div class="kategori-proyek">Web · Pendidikan</div>
+          </div>
+          <div class="isi-proyek">
+            <div class="judul-proyek">KampusKu — Portal Akademik Digital</div>
+            <div class="deskripsi-proyek">Sistem informasi akademik berbasis web untuk mahasiswa dan dosen. Fitur absensi QR Code, jadwal kuliah, pengumuman, rekap nilai, dan transkrip yang bisa diunduh langsung.</div>
+            <div class="tumpukan-teknologi">
+              <span class="lencana-teknologi">PHP</span>
+              <span class="lencana-teknologi hijau">MySQL</span>
+              <span class="lencana-teknologi ungu">QR Code</span>
+              <span class="lencana-teknologi">HTML/CSS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Proyek 6 -->
+        <div class="kartu-proyek tampil">
+          <div class="gambar-proyek">
+            🔐
+            <div class="kategori-proyek">Keamanan · IoT</div>
+          </div>
+          <div class="isi-proyek">
+            <div class="judul-proyek">SmartLock — Akses Pintu Berbasis Wajah</div>
+            <div class="deskripsi-proyek">Sistem kunci pintu otomatis menggunakan pengenalan wajah dan RFID dengan Raspberry Pi. Dilengkapi log akses real-time, notifikasi WhatsApp, dan panel admin berbasis web.</div>
+            <div class="tumpukan-teknologi">
+              <span class="lencana-teknologi">Raspberry Pi</span>
+              <span class="lencana-teknologi hijau">Python</span>
+              <span class="lencana-teknologi ungu">OpenCV</span>
+              <span class="lencana-teknologi">Firebase</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================
+       SEKSI KONTAK
+       ============================================ -->
+  <section id="kontak">
+    <div class="container">
+      <div class="kontak-bungkus">
+
+        <div class="tampil">
+          <div class="label-seksi" style="margin: 0 auto 18px; display: table;">✦ Hubungi Saya</div>
+          <h2 class="judul-seksi">Mari Berkolaborasi</h2>
+          <p class="subjudul-seksi">
+            Punya ide proyek atau ingin berdiskusi tentang teknologi? Kirim pesan
+            dan saya akan membalas dalam 24 jam.
+          </p>
+        </div>
+
+        <div class="formulir-kontak tampil">
+          <div class="baris-formulir">
+            <div class="grup-formulir">
+              <label>Nama Lengkap</label>
+              <input type="text" placeholder="Nama Anda">
+            </div>
+            <div class="grup-formulir">
+              <label>Alamat Email</label>
+              <input type="email" placeholder="email@contoh.com">
+            </div>
+          </div>
+          <div class="grup-formulir">
+            <label>Subjek</label>
+            <input type="text" placeholder="Kolaborasi / Pertanyaan Proyek">
+          </div>
+          <div class="grup-formulir">
+            <label>Pesan</label>
+            <textarea placeholder="Ceritakan ide atau proyek yang ingin Anda diskusikan..."></textarea>
+          </div>
+          <button class="tombol-utama tombol-kirim" id="tombolKirim">
+            <span>✉️</span> Kirim Pesan
+          </button>
+        </div>
+
+        <div class="tautan-sosial tampil">
+          <a href="https://www.instagram.com/syyahrial_?igsh=MWl4dTVydzc3bHZ1Mw==" class="tautan-media">
+            <span class="ikon-sosial">📧</span> Instagram
+          </a>
+          <a href="https://wa.me/+6282251226224" class="tautan-media" target="_blank">
+            <span class="ikon-sosial">💬</span> WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-hak-cipta">
+      © 2025 <span>Syahrial Husna Daulay</span>. Semua hak dilindungi.
+    </div>
+    <div class="footer-tautan">
+      <a href="#">Kebijakan Privasi</a>
+      <a href="#">Syarat Penggunaan</a>
+      <a href="#">Peta Situs</a>
+    </div>
+  </footer>
+
+
+  <!-- ============================================
+       JAVASCRIPT
+       ============================================ -->
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    const hamburger  = document.getElementById('hamburger');
+    const navOverlay = document.getElementById('navOverlay');
+    hamburger.addEventListener('click', () => navOverlay.classList.toggle('buka'));
+    function tutupNav() { navOverlay.classList.remove('buka'); }
+
+    const elemen = document.querySelectorAll('.tampil');
+    const pengamat = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('terlihat'), i * 80);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+    elemen.forEach(el => pengamat.observe(el));
+
+    const seksi     = document.querySelectorAll('section[id]');
+    const tautanNav = document.querySelectorAll('.nav-tautan a');
+    window.addEventListener('scroll', () => {
+      let aktif = '';
+      seksi.forEach(s => { if (window.scrollY >= s.offsetTop - 100) aktif = s.id; });
+      tautanNav.forEach(a => {
+        a.style.color = (a.getAttribute('href') === '#' + aktif) ? 'var(--aksen-1)' : '';
+      });
+    });
+
+    document.getElementById('tombolKirim').addEventListener('click', function(e) {
+      e.preventDefault();
+      this.innerHTML = '✅ Pesan Terkirim!';
+      this.style.background = 'linear-gradient(135deg, #22c55e, #16a34a)';
+      setTimeout(() => {
+        this.innerHTML = '<span>✉️</span> Kirim Pesan';
+        this.style.background = '';
+      }, 3000);
+    });
+  </script>
+
+<script src="script.js"></script>
+</body>
+</html>
